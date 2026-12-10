@@ -31,18 +31,21 @@ Then:
 
 **Scoring:** stars x50 + forks x40 + commits x5 + clones x2 + views x1
 
+
+**Scoring:** stars x50 + forks x40 + commits x5 + clones x2 + views x1
+
 | Rank | Repository | Language | Score | Highlight |
 |------|-----------|----------|------:|-----------|
-| 1 | [letloop](https://github.com/amirouche/letloop) | Scheme | 2105 | 352 commits |
-| 2 | [bb.py](https://github.com/amirouche/bb.py) | Python | 1948 | 316 commits |
-| 3 | [seed](https://github.com/amirouche/seed) | Scheme | 1507 | 93 views in 14 days |
-| 4 | [mutation.py](https://github.com/amirouche/mutation.py) | Python | 1429 | 188 commits |
-| 5 | [asyncio-foundationdb](https://github.com/amirouche/asyncio-foundationdb) | Python | 1331 | 217 commits |
-| 6 | [bb.scm](https://github.com/amirouche/bb.scm) | Scheme | 733 | 95 commits |
-| 7 | [united.scheme.rs](https://github.com/amirouche/united.scheme.rs) | Scheme | 372 | 61 commits |
-| 8 | [amirouche](https://github.com/amirouche/amirouche) | Python | 315 | 45 commits |
-| 9 | [monolink](https://github.com/amirouche/monolink) | Scheme | 219 | 30 commits |
-| 10 | [mobius](https://github.com/amirouche/mobius) | Makefile | 190 | 13 commits |*12 owned public repositories scored and ranked.*
+| 1 | [bb.py](https://github.com/amirouche/bb.py) | Python | 5103 | 878 clones in 14 days |
+| 2 | [united.scheme.rs](https://github.com/amirouche/united.scheme.rs) | Shell | 4921 | 2074 clones in 14 days |
+| 3 | [letloop](https://github.com/amirouche/letloop) | Scheme | 2051 | 352 commits |
+| 4 | [asyncio-foundationdb](https://github.com/amirouche/asyncio-foundationdb) | Python | 1887 | 286 clones in 14 days |
+| 5 | [seed](https://github.com/amirouche/seed) | Scheme | 1485 | 54 commits |
+| 6 | [mutation.py](https://github.com/amirouche/mutation.py) | Python | 1169 | 188 commits |
+| 7 | [bb.scm](https://github.com/amirouche/bb.scm) | Scheme | 709 | 95 commits |
+| 8 | [amirouche](https://github.com/amirouche/amirouche) | Python | 304 | 47 commits |
+| 9 | [monolink](https://github.com/amirouche/monolink) | Scheme | 222 | 30 commits |
+| 10 | [mobius](https://github.com/amirouche/mobius) | Makefile | 180 | 13 commits |
 
 ---
 
