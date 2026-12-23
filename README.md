@@ -31,9 +31,6 @@ Then:
 
 **Scoring:** stars x50 + forks x40 + commits x5 + clones x2 + views x1
 
-
-**Scoring:** stars x50 + forks x40 + commits x5 + clones x2 + views x1
-
 | Rank | Repository | Language | Score | Highlight |
 |------|-----------|----------|------:|-----------|
 | 1 | [bb.py](https://github.com/amirouche/bb.py) | Python | 5103 | 878 clones in 14 days |
